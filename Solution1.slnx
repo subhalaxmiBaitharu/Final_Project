@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="reactproject1/reactproject1.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="WebApplication1/WebApplication1.csproj" />
+</Solution>
